@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TICinema.Theater.Grpc", "TICinema.Theater.Grpc\TICinema.Theater.Grpc.csproj", "{6CE96C14-7F78-41D3-B0A3-E72654FE44A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TICinema.Theater.Domain", "TICinema.Theater.Domain\TICinema.Theater.Domain.csproj", "{7CAB9F2B-87F2-45C7-900F-BB56EF038BCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TICinema.Theater.Application", "TICinema.Theater.Application\TICinema.Theater.Application.csproj", "{527FC0D6-C861-4159-8796-D6291F418913}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TICinema.Theater.Infrastructure", "TICinema.Theater.Infrastructure\TICinema.Theater.Infrastructure.csproj", "{2B3B8487-2BE0-4614-BC7F-FA41337B3113}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6CE96C14-7F78-41D3-B0A3-E72654FE44A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CE96C14-7F78-41D3-B0A3-E72654FE44A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CE96C14-7F78-41D3-B0A3-E72654FE44A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CE96C14-7F78-41D3-B0A3-E72654FE44A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CAB9F2B-87F2-45C7-900F-BB56EF038BCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CAB9F2B-87F2-45C7-900F-BB56EF038BCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CAB9F2B-87F2-45C7-900F-BB56EF038BCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CAB9F2B-87F2-45C7-900F-BB56EF038BCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{527FC0D6-C861-4159-8796-D6291F418913}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{527FC0D6-C861-4159-8796-D6291F418913}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{527FC0D6-C861-4159-8796-D6291F418913}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{527FC0D6-C861-4159-8796-D6291F418913}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B3B8487-2BE0-4614-BC7F-FA41337B3113}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B3B8487-2BE0-4614-BC7F-FA41337B3113}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B3B8487-2BE0-4614-BC7F-FA41337B3113}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B3B8487-2BE0-4614-BC7F-FA41337B3113}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
